@@ -1,0 +1,4 @@
+student_id,laboratory_id,score,comment
+s001,lab_01,87.5,Первая попытка
+s002,lab_01,101,Ошибка
+s002,lab_01,90,Вторая строка с верным баллом

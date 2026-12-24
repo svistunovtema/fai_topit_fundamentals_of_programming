@@ -1,0 +1,27 @@
+{
+  "students": [
+    {
+      "student_id": "s001",
+      "full_name": "Артём Свистунов",
+      "group": "K3141",
+      "registered": "2026-12-24",
+      "active": true
+    },
+    {
+      "student_id": "s002",
+      "full_name": "Родион Костерин",
+      "group": "P3120",
+      "registered": "2026-12-24",
+      "active": true
+    },
+    {
+      "student_id": "s003",
+      "full_name": "Ярослав Мамыкин",
+      "group": "P3120",
+      "registered": "2026-12-24",
+      "active": true
+    }
+  ],
+  "labs": [],
+  "submissions": []
+}
